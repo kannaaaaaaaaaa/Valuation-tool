@@ -1,6 +1,6 @@
-company,ev_ebitda
-Peer A,9.5
-Peer B,10.8
-Peer C,8.9
-Peer D,11.2
-Peer E,10.1
+company,ticker,ev_ebitda,notes
+Constellation Energy,CEG,19.47,Largest US nuclear operator; premium driven by AI data center contracts and clean energy narrative
+NRG Energy,NRG,11.78,Diversified retail + generation; LS Power acquisition significantly expanded gas capacity in 2025
+Talen Energy,TLN,29.69,Small-cap pure-play nuclear; elevated multiple reflects AWS/Amazon data center colocation deal at Susquehanna
+AES Corporation,AES,8.20,Diversified global IPP; lower multiple reflects higher international exposure and renewables mix
+Public Service Enterprise Group,PEG,10.50,Regulated NJ utility with nuclear assets; discount to peers reflects regulated vs merchant mix

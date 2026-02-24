@@ -1,6 +1,5 @@
-deal,ev_ebitda,year
-Deal 1,11.5,2022
-Deal 2,12.1,2023
-Deal 3,10.9,2021
-Deal 4,13.0,2024
-Deal 5,12.4,2020
+deal,acquirer,target,ev_ebitda,year,deal_value_bn,notes
+VST / Lotus Infrastructure,Vistra Corp,Lotus gas assets (2.6 GW),7.00,2025,1.9,Natural gas acquisition; 7x 2026 adj. EBITDA; faster/cheaper than greenfield build
+NRG / LS Power Gas Assets,NRG Energy,LS Power 13 GW gas portfolio,7.50,2025,12.0,Doubles NRG generation capacity; 7.5x 2026 EBITDA; primarily eastern US grid
+CEG / South Texas Project,Constellation Energy,NRG 44% STP stake (1100 MW nuclear),9.50,2024,1.65,Nuclear capacity addition; premium reflects clean baseload scarcity value
+VST / Energy Harbor,Vistra Corp,Energy Harbor (4 nuclear plants),8.00,2023,3.43,Created Vistra Vision clean energy subsidiary; expanded nuclear to 6 GW
